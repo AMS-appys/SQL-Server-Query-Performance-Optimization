@@ -225,22 +225,10 @@ The project scripts can be organized as follows:
 ```text
 SQL-Server-Query-Optimization/
 │
-├── SQL/
-│   ├── 
-│   ├── 
-│   ├──
-│   ├── 
-│   ├── 
-│   ├──
-│   ├──
-│   ├──
-│   ├──
-│   ├──
-│   └──
+├── Database Creations With Tables
+├── Followed SQL_1 to 19 Steps  
 │
-├── 
-│
-├── 
+├── ScreenShots/
 │
 └── README.md
 ```
